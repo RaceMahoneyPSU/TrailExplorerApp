@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary forest green -->
+    <color name="primaryColor">#2E7D32</color>
+    <color name="primaryColorDark">#1B5E20</color>
+    <color name="primaryLight">#81C784</color>
+
+    <!-- Neutral surfaces -->
+    <color name="surfaceBackground">#F0F5F0</color>
+    <color name="onSurfaceText">#333333</color>
+
+    <!-- FAB accent -->
+    <color name="fabColor">#388E3C</color>   <!-- slightly brighter green -->
+
+    <!-- Map marker / highlight color if needed -->
+    <color name="accentColor">#4CAF50</color>
+</resources>
